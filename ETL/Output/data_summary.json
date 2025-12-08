@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "total_vehicles": 63000,
+    "unique_brands": 89,
+    "unique_models": 234,
+    "year_range": {
+      "min": 1990,
+      "max": 2025
+    },
+    "fuels": [
+      "Diesel",
+      "Hybride",
+      "Essence",
+      "Electrique"
+    ],
+    "configs": [
+      "Eco",
+      "Top",
+      "Base",
+      "Luxury",
+      "Mid",
+      "AMG",
+      "RS",
+      "Premium",
+      "Comfort",
+      "Sport",
+      "Executive",
+      "Standard"
+    ],
+    "loaded_at": "2025-12-08T22:36:54.039421",
+    "file_hash": "03309d86f4cdf3b08fe51812d2521ae3"
+  },
+  "sample_vehicles": [
+    {
+      "Marque": "Twelfth",
+      "Modele": "generation Toyota Corolla.",
+      "Annee": "1990",
+      "Config": "Base",
+      "Transmission": "Manual",
+      "Carburant": "Hybride",
+      "Puissance": "30",
+      "Vitesse": "120",
+      "Acceleration": "16.0",
+      "Consommation": "9.5",
+      "Source": "Wikipedia",
+      "DateScrape": "2025-12-08T22:31:03.551324",
+      "PuissanceNum": 30.0,
+      "VitesseNum": 120.0,
+      "PrixEstime": 12000
+    },
+    {
+      "Marque": "Twelfth",
+      "Modele": "generation Toyota Corolla.",
+      "Annee": "1990",
+      "Config": "Standard",
+      "Transmission": "Manual",
+      "Carburant": "Electrique",
+      "Puissance": "40",
+      "Vitesse": "125",
+      "Acceleration": "15.7",
+      "Consommation": "9.5",
+      "Source": "Wikipedia",
+      "DateScrape": "2025-12-08T22:31:03.551381",
+      "PuissanceNum": 40.0,
+      "VitesseNum": 125.0,
+      "PrixEstime": 14400
+    },
+    {
+      "Marque": "Twelfth",
+      "Modele": "generation Toyota Corolla.",
+      "Annee": "1990",
+      "Config": "Comfort",
+      "Transmission": "Manual",
+      "Carburant": "Essence",
+      "Puissance": "50",
+      "Vitesse": "130",
+      "Acceleration": "15.4",
+      "Consommation": "9.5",
+      "Source": "Wikipedia",
+      "DateScrape": "2025-12-08T22:31:03.551399",
+      "PuissanceNum": 50.0,
+      "VitesseNum": 130.0,
+      "PrixEstime": 17600
+    },
+    {
+      "Marque": "Twelfth",
+      "Modele": "generation Toyota Corolla.",
+      "Annee": "1990",
+      "Config": "Sport",
+      "Transmission": "Manual",
+      "Carburant": "Diesel",
+      "Puissance": "60",
+      "Vitesse": "135",
+      "Acceleration": "15.1",
+      "Consommation": "9.5",
+      "Source": "Wikipedia",
+      "DateScrape": "2025-12-08T22:31:03.551417",
+      "PuissanceNum": 60.0,
+      "VitesseNum": 135.0,
+      "PrixEstime": 20000
+    },
+    {
+      "Marque": "Twelfth",
+      "Modele": "generation Toyota Corolla.",
+      "Annee": "1990",
+      "Config": "Premium",
+      "Transmission": "Manual",
+      "Carburant": "Hybride",
+      "Puissance": "70",
+      "Vitesse": "140",
+      "Acceleration": "14.8",
+      "Consommation": "9.5",
+      "Source": "Wikipedia",
+      "DateScrape": "2025-12-08T22:31:03.551446",
+      "PuissanceNum": 70.0,
+      "VitesseNum": 140.0,
+      "PrixEstime": 24000
+    }
+  ]
+}

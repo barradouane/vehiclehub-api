@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+package-lock.json
+__pycache__/
+*.pyc
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Archive (do not commit)
+archive/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+error_log.txt
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+
+# Build outputs
+backend/build/
+dist/
+out/
+
+# Temporary files
+*.tmp
+*.temp
+tempCodeRunnerFile.*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Database (if using local db)
+*.sqlite
+*.db
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Project specific
+output.xlsx
+ETL/Output/*.json
+ETL/Output/*.csv
+!ETL/Output/data.json
+!ETL/Output/data.csv
+!ETL/Output/data_summary.json

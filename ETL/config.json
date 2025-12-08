@@ -1,0 +1,30 @@
+{
+  "scraping_urls": [
+    {
+      "name": "Automobile Propre",
+      "url": "https://www.automobile-propre.com",
+      "description": "Site français sur les voitures électriques et hybrides"
+    },
+    {
+      "name": "Largus",
+      "url": "https://www.largus.fr",
+      "description": "Fiches techniques de voitures (français)"
+    },
+    {
+      "name": "L'Argus",
+      "url": "https://www.largus.fr/voitures-occasion",
+      "description": "Voitures d'occasion en France"
+    }
+  ],
+  "scraping_config": {
+    "timeout": 10,
+    "delay_between_requests": 2,
+    "max_retries": 3,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "output": {
+    "format": "json",
+    "encoding": "utf-8",
+    "path": "Output/data.json"
+  }
+}
