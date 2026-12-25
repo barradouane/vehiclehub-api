@@ -4,6 +4,22 @@
 
 VehicleHub turns a vehicle catalogue into a searchable HTTP API. The [dataset summary](ETL/Output/data_summary.json) records **63,000 vehicle entries**. A client can discover available filters, search by make and model, and inspect catalogue statistics.
 
+| Vehicle entries | Distinct brand labels | Model labels | Model years |
+| ---: | ---: | ---: | ---: |
+| 63,000 | 89 | 234 | 1990–2025 |
+
+## How a lookup works
+
+```mermaid
+flowchart TD
+    A["Python ETL"] --> B["JSON catalogue"]
+    B --> C["In-memory data service"]
+    D["Client request"] --> E["Express router"]
+    E --> F["Vehicle controller"]
+    F --> C
+    C --> G["Filtered JSON response"]
+```
+
 ## Try the API
 
 From the repository root, start the backend with the included dataset.
@@ -42,3 +58,7 @@ The [Express application](backend/src/index.ts) mounts the router at `/vehicles`
 | `POST /vehicles/query` | Submit a structured query |
 
 [Backend startup notes](backend/STARTUP.md) · [ETL configuration](ETL/config.json)
+
+## Author
+
+[Amine Barradouane](https://github.com/barradouane)
